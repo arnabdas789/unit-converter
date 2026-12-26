@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unit Converter</title><style>body{font-family:sans-serif;background:#111;color:#fff;padding:20px;text-align:center}button,input,select,textarea{padding:14px;border:none;border-radius:14px;font-size:16px;margin:5px}button{background:#00c853;color:#fff;font-weight:bold}#out{font-size:28px;margin:20px;color:#00e676}</style></head><body>
+<h1>Unit Converter</h1><input id="v" type="number" placeholder="Value">
+<select id="t"><option value="km">Km to Miles</option><option value="kg">Kg to Pounds</option><option value="c">Celsius to Fahrenheit</option><option value="m">Meters to Feet</option></select>
+<br><button onclick="go()">Convert</button><div id="out"></div><p>By Arnab Das</p>
+<script>function go(){let x=+v.value;out.textContent=t.value=='km'?(x*0.621).toFixed(2)+' miles':t.value=='kg'?(x*2.205).toFixed(2)+' lbs':t.value=='c'?(x*9/5+32).toFixed(1)+' F':(x*3.281).toFixed(2)+' feet'}</script></body></html>
